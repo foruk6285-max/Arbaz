@@ -1,0 +1,6 @@
+{
+  "name": "PulseWave",
+  "description": "Song editor and real-time FFT sound visualizer studio with waveform trimming, 5-band equalizer, audio effects, and WAV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
